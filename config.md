@@ -1,4 +1,4 @@
-LabFyre still has all the config files available to you from labwc, that being: [autostart], [environment], [shutdown], [rc.xml](rc.xml), [menu.xml], & [themerc-override]. But it also adds a [reconfigure] script that runs when labwc is told to reload its configs. Additionally, [rc.xml](rc.xml) can import other XML files via [Ximport](Ximport).
+LabFyre still has all the config files available to you from labwc, that being: [autostart], [environment], [shutdown], [rc.xml](https://github.com/FyreX-opensource-design/labFyre/wiki/config#:~:text=via%20Ximport.-,rc.xml,-rc.xml%20contains), [menu.xml], & [themerc-override]. But it also adds a [reconfigure] script that runs when labwc is told to reload its configs. Additionally, [rc.xml](rc.xml) can import other XML files via [Ximport](https://github.com/FyreX-opensource-design/labFyre/wiki/config#:~:text=%3C/labwc_config%3E-,Ximport,-you%20can%20also).
 
 # rc.xml
 
